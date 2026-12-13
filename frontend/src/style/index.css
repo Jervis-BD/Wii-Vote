@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: clamp(26px, 4vw, 48px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #d9f2ff;
+    background-image: url('../images/crt-frame.svg?v=2'), url('../images/bubbles.svg?v=2');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%, cover;
+    color: #172d55;
+    cursor: url('../cursor/wii.cur'), auto;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.site-header,
+.card {
+    background-color: #ffffff;
+    border: 1px solid #a6d8f4;
+    border-radius: 24px;
+    box-shadow: 0 6px 18px #173d6614;
+}
+
+.site-header {
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 14px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.site-header a {
+    color: #174c81;
+    font-weight: 600;
+}
+
+main {
+    width: 100%;
+    max-width: 760px;
+    margin: 40px auto 24px;
+    text-align: center;
+}
+
+.home-screen {
+    position: relative;
+    padding: clamp(26px, 4vw, 48px) 0 0;
+    background-image: url('../images/bubbles.svg?v=2');
+    background-size: cover;
+}
+
+.home-screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('../images/crt-frame.svg?v=2') center / 100% 100% no-repeat;
+    pointer-events: none;
+}
+
+.home-page {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    max-width: none;
+    margin: 0;
+}
+
+.home-page h1 {
+    margin: 0;
+    font-size: clamp(2.75rem, 16vw, 15rem);
+}
+
+.bottom-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(10px, 3vw, 48px);
+    width: 100%;
+    padding: clamp(12px, 2.5vh, 28px) clamp(28px, 7vw, 120px) clamp(24px, 4vh, 48px);
+    border-top: 1px solid #aeb5b9;
+    background: linear-gradient(#e7e8e5, #cfd2cf);
+    text-align: center;
+}
+
+.bottom-nav .link-button {
+    display: grid;
+    place-items: center;
+    min-height: clamp(62px, 15vh, 160px);
+    padding: 10px;
+    border: 2px solid #5baace;
+    border-radius: 999px;
+    background: linear-gradient(#fff, #edf9ff 43%, #d5eefb 45%, #aed8ec);
+    box-shadow: 0 3px 6px #173d6626;
+    color: #172d55;
+    font-size: clamp(1rem, 3.6vw, 3.5rem);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.bottom-nav .link-button:hover {
+    filter: brightness(.96);
+}
+
+.topic {
+    padding: 32px 24px;
+}
+
+.topic h2 {
+    margin: 16px 0 24px;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+a {
+    cursor: url('../cursor/wii.cur'), pointer;
+}
+
+a:focus-visible {
+    outline: 3px solid #174c81;
+    outline-offset: 4px;
+}
+
+.results {
+    max-width: 500px;
+    margin: 20px auto 0;
+    padding: 18px;
+}
+
+.results p {
+    margin: 8px 0 0;
+}
+
+@media (max-width: 480px) {
+    main {
+        margin-top: 24px;
+    }
+}

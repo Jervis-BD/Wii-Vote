@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900">
+    <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#c8edfc"/>
+            <stop offset=".52" stop-color="#b4e6fa"/>
+            <stop offset="1" stop-color="#94d1f1"/>
+        </linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".38" r=".65">
+            <stop stop-color="#f5fdff" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#e1f7ff" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glass" cx=".52" cy=".58" r=".6">
+            <stop stop-color="#8ccfee" stop-opacity=".08"/>
+            <stop offset=".55" stop-color="#b3e5f8" stop-opacity=".24"/>
+            <stop offset=".87" stop-color="#e3faff" stop-opacity=".62"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".9"/>
+        </radialGradient>
+        <radialGradient id="shine">
+            <stop stop-color="#fff" stop-opacity=".96"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </radialGradient>
+
+        <g id="bubble">
+            <circle r="50" fill="url(#glass)" stroke="#effcff" stroke-opacity=".7"/>
+            <ellipse cx="-21" cy="-28" rx="16" ry="8" fill="url(#shine)" transform="rotate(-34 -21 -28)"/>
+            <ellipse cx="28" cy="29" rx="10" ry="5" fill="url(#shine)" opacity=".5" transform="rotate(-35 28 29)"/>
+        </g>
+    </defs>
+
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <rect width="1440" height="900" fill="url(#glow)"/>
+
+    <g fill="none" stroke="#f0fbff" stroke-opacity=".22" stroke-width="32">
+        <circle cx="720" cy="408" r="290"/>
+        <circle cx="720" cy="408" r="431"/>
+        <circle cx="720" cy="408" r="574"/>
+        <circle cx="720" cy="408" r="726"/>
+    </g>
+
+    <use href="#bubble" transform="translate(121 159) scale(.56)"/>
+    <use href="#bubble" transform="translate(1390 215) scale(1.65)"/>
+    <use href="#bubble" transform="translate(61 842) scale(2.15)"/>
+    <use href="#bubble" transform="translate(1250 696) scale(.73)"/>
+    <use href="#bubble" transform="translate(557 687) scale(.33)" opacity=".85"/>
+    <use href="#bubble" transform="translate(845 771) scale(.62)" opacity=".85"/>
+</svg>
